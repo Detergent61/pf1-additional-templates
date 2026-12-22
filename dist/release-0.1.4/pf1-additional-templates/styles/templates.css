@@ -1,0 +1,4 @@
+.pf1-additional-templates {
+  display: contents;
+}
+.pf1-additional-templates input, .pf1-additional-templates select { min-width: 0; }

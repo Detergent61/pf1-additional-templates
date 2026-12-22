@@ -1,0 +1,17 @@
+{
+  "id": "pf1-additional-templates",
+  "title": "PF1 Additional Templates",
+  "description": "Additional area template variants for Advanced Templates PF1: adjustable cones, trapezoids, crosses, stars, and rings.",
+  "version": "0.1.4",
+  "authors": [{ "name": "mattp" }],
+  "compatibility": { "minimum": "13", "verified": "13", "maximum": "13.999" },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/templates.css"],
+  "relationships": {
+    "systems": [{ "id": "pf1", "type": "system", "compatibility": { "minimum": "11.11", "verified": "11.11", "maximum": "11.999" } }],
+    "requires": [
+      { "id": "ckl-advanced-templates-pf1", "type": "module", "manifest": "https://github.com/dmrickey/ckl-advanced-templates-pf1/releases/latest/download/module.json", "compatibility": { "minimum": "3.1.3", "verified": "3.1.3" } },
+      { "id": "lib-wrapper", "type": "module", "manifest": "https://github.com/ruipin/fvtt-lib-wrapper/releases/latest/download/module.json" }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "pf1-additional-templates",
+  "version": "0.1.4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "pwsh -NoProfile -File tools/test.ps1",
+    "test:v11": "node --test --test-isolation=none tests/*.test.mjs",
+    "test:v12": "node --test --test-isolation=none tests/v12/*.test.mjs",
+    "package": "pwsh -NoProfile -File tools/package.ps1",
+    "package:v11": "pwsh -NoProfile -File tools/package.ps1 -Target pf1-v11",
+    "package:v12": "pwsh -NoProfile -File tools/package.ps1 -Target pf1-v12"
+  }
+}
