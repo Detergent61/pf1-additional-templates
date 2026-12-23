@@ -23,6 +23,48 @@ Place areas through PF1 item actions or the Regions toolbar. Configure shape dim
 
 ---
 
+> The following usage reference describes the PF1 v12 release. For PF1 v11, see the [earlier documentation](docs/previous-readme.md).
+
+## Area Shapes and Controls
+
+In an item's action, open **Miscellaneous → Area Templates** and choose a shape. PF1 handles action count, colour, origin, targeting, duration and token attachment. The size formula uses PF1's roll data and feet-to-scene conversion; additional dimensions use scene units and accept numbers.
+
+| Shape | Primary size | Additional controls |
+| --- | --- | --- |
+| Circle | Radius | Native PF1 settings |
+| Cone | Length | Opening angle from 1 to 360 degrees |
+| Rectangle | Length | Width and rotation |
+| Line | Length | Width and rotation |
+| Ellipse | X radius | Y radius and rotation |
+| Ring | Outer radius | Inner radius |
+| Trapezoid | Length | Starting and ending widths |
+| Cross | Centre-to-tip arm length | Arm width and rotation |
+| Star | Outer radius | Point count, inner-radius percentage and rotation |
+
+When blank, rectangle width uses its length, ellipse Y radius uses its X radius, and ring inner radius defaults to half the outer radius. A cross's total span is twice its arm length. Trapezoids follow their facing. Self-origin ellipses can be rotated in the placement preview with the mouse wheel; hold Shift for larger steps.
+
+### Region tools and editing
+
+The Regions toolbar provides separate **Trapezoid**, **Cross** and **Star** tools. Press and drag to set size and facing, then release to create the area; right-click cancels. Defaults are a trapezoid with 5-foot starting and 10-foot ending widths, 5-foot cross arm width, and a five-point star with a 50% inner radius. Native region tools remain available for other shapes.
+
+Select a custom region to use its move and rotation handles. Cross handles separately adjust arm length and width; trapezoid handles adjust length and each end width; star handles adjust inner and outer radii. Point count is set in the region shape editor. The native shape editor also exposes the dimensions for individual shapes in multi-shape regions.
+
+**Smooth Item Area Templates**, in module settings, controls whether newly placed item areas use smooth geometry. It is off by default and does not rewrite existing regions. Standalone toolbar shapes start smooth. Foundry handles region geometry, walls, levels and highlighting; PF1 retains its action targeting and duration behavior.
+
+### Macro controls
+
+The module exposes `game.modules.get("pf1-additional-templates").api`. Use `open()` for the configuration dialog, `preview()` to place an area, and `configure(region, options)` to change an existing one. For example:
+
+```js
+const api = game.modules.get("pf1-additional-templates").api;
+const region = await api.preview({ variant: "ring", distance: 20, innerRadius: 10 });
+if (region) await api.configure(region, { innerRadius: 5 });
+```
+
+See the [PF1 v12 guide](pf1-v12/README.md) for all preview options, placement controls and migration details. The PF1 v11 version uses Advanced Templates PF1 instead of the v12 native-region implementation.
+
+---
+
 ## Installation
 
 - **PF1 v12:** version 0.2.5, source in [`pf1-v12/`](pf1-v12/).
