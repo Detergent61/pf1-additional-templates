@@ -1,6 +1,6 @@
 # PF1 Additional Templates - PF1 v12
 
-Version **0.2.0-alpha.5**, for **Pathfinder 1e 12.0-12.x** on **Foundry 14.370-14.x**. Requires no other modules.
+Version **0.2.5**, for **Pathfinder 1e 12.0-12.x** on **Foundry 14.370-14.x**. Requires no other modules.
 
 ## Install
 

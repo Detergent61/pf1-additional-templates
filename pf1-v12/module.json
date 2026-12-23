@@ -2,12 +2,34 @@
   "id": "pf1-additional-templates",
   "title": "PF1 Additional Templates",
   "description": "Additional region shapes and item action dimensions for Pathfinder 1e v12, including ellipses, trapezoids, crosses, stars, and configurable cones, rings, and rectangles.",
-  "version": "0.2.0-alpha.5",
-  "authors": [{ "name": "mattp" }],
-  "compatibility": { "minimum": "14.370", "verified": "14.371", "maximum": "14.999" },
-  "esmodules": ["scripts/main.mjs"],
-  "styles": ["styles/templates.css"],
+  "version": "0.2.5",
+  "authors": [
+    {
+      "name": "mattp"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.370",
+    "verified": "14.371",
+    "maximum": "14.999"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/templates.css"
+  ],
   "relationships": {
-    "systems": [{ "id": "pf1", "type": "system", "compatibility": { "minimum": "12.0", "verified": "12.0", "maximum": "12.999" } }]
+    "systems": [
+      {
+        "id": "pf1",
+        "type": "system",
+        "compatibility": {
+          "minimum": "12.0",
+          "verified": "12.0",
+          "maximum": "12.999"
+        }
+      }
+    ]
   }
 }
