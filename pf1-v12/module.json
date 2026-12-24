@@ -5,7 +5,7 @@
   "version": "0.2.5",
   "authors": [
     {
-      "name": "mattp"
+      "name": "Detergent"
     }
   ],
   "compatibility": {
@@ -31,5 +31,8 @@
         }
       }
     ]
-  }
+  },
+  "url": "https://github.com/Detergent61/pf1-additional-templates",
+  "manifest": "https://raw.githubusercontent.com/Detergent61/pf1-additional-templates/main/pf1-v12/module.json",
+  "download": "https://github.com/Detergent61/pf1-additional-templates/releases/download/v0.2.5/pf1-additional-templates-0.2.5-pf1-v12-foundry.zip"
 }
